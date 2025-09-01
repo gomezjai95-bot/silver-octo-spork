@@ -1,0 +1,39 @@
+{
+  "name": "sheetsee",
+  "version": "0.1.0",
+  "description": "module for building out custom sheetsee.js instances",
+  "main": "bin.js",
+  "bin": {
+    "sheetsee": "bin.js"
+  },
+  "scripts": {
+    "test": "standard"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jlord/sheetsee.git"
+  },
+  "author": {
+    "name": "Jessica Lord"
+  },
+  "license": "BSD-2-Clause",
+  "bugs": {
+    "url": "https://github.com/jlord/sheetsee/issues"
+  },
+  "keywords": [
+    "spreadsheet",
+    "data",
+    "google spreadsheet"
+  ],
+  "dependencies": {
+    "browserify": "^2.35.4",
+    "lodash.assign": "^2.1.0",
+    "sheetsee-core": "^0.1.1",
+    "sheetsee-maps": "^1.0.0",
+    "sheetsee-tables": "^0.2.0",
+    "through": "^2.3.8"
+  },
+  "devDependencies": {
+    "standard": "^8.6.0"
+  }
+}
